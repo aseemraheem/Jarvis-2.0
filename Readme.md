@@ -1,4 +1,4 @@
-cat > README.md <<'EOF'
+
 # 🤖 JARVIS 2.0 — Python Voice Assistant
 
 <p align="center">
